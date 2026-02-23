@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Ana",
+    "email": "ana@example.com",
+    "ts": 1771444273840,
+    "files": [
+      "1000086799.jpg"
+    ]
+  },
+  {
+    "name": "hola",
+    "email": "d@example.com",
+    "ts": 1771447943760,
+    "files": []
+  }
+]
